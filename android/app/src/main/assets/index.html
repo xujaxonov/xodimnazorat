@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Montajchi</title>
+<style>
+:root{--ink:#111;--mute:#666;--line:#e2e2e2;--soft:#f3f3f3;--red:#e4002b;--green:#0a7d38;--amber:#b25e00}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:#fff;color:var(--ink);font:17px/1.4 system-ui,-apple-system,Roboto,"Segoe UI",sans-serif}
+body{padding:0 0 30px}
+h1{font-size:26px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+h2{font-size:20px;margin:22px 0 8px}
+p{margin:6px 0}
+.mute{color:var(--mute)}.sm{font-size:14px}.r{color:var(--red)}.g{color:var(--green)}
+.wrap{padding:16px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:14px 16px 12px;border-bottom:3px solid var(--ink)}
+.top b{font-size:19px;display:block}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:4px 8px;background:var(--soft)}
+.chip i{width:9px;height:9px;border-radius:50%;background:#999}
+.chip.on i{background:var(--green)}.chip.bad{background:var(--red);color:#fff}.chip.bad i{background:#fff}
+label{display:block;font-weight:600;font-size:15px;margin:14px 0 5px}
+input,select,textarea{width:100%;font:17px system-ui,sans-serif;padding:12px;border:1.5px solid #bbb;background:#fff;color:var(--ink);border-radius:0;min-height:50px}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-offset:-1px}
+button,.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;border:2px solid var(--ink);background:#fff;color:var(--ink);font:700 17px system-ui,sans-serif;padding:10px 14px;margin:10px 0 0;text-decoration:none;border-radius:0}
+button:active{transform:translateY(1px)}
+button.p{background:var(--ink);color:#fff}
+button.red{background:var(--red);border-color:var(--red);color:#fff}
+button.s{min-height:42px;font-size:15px;width:auto;margin:0;padding:6px 12px}
+button:disabled{opacity:.45}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.card{border-top:4px solid var(--ink);padding:12px 0 14px;margin-top:14px}
+.card.act{border-color:var(--red)}
+.card.done{border-color:var(--line);color:var(--mute)}
+.card .t{font-size:19px;font-weight:700;margin:2px 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.banner{padding:12px 16px;background:var(--red);color:#fff;font-weight:600}
+.banner button{border-color:#fff;color:#fff;background:transparent;margin-top:8px;min-height:44px}
+.banner.warn{background:#fff3e0;color:var(--amber)}
+.banner.warn button{border-color:var(--amber);color:var(--amber)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
+.stats div{background:var(--soft);padding:10px}
+.stats b{display:block;font-size:22px}
+.stats span{font-size:13px;color:var(--mute)}
+ul.chk{list-style:none;margin:10px 0 0;padding:0}
+ul.chk li{display:grid;grid-template-columns:32px 1fr auto;gap:8px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+ul.chk .ic{font-size:22px;font-weight:800;text-align:center}
+ul.chk .ok .ic{color:var(--green)}ul.chk .no .ic{color:var(--red)}
+ul.chk small{display:block;color:var(--mute);font-size:13px}
+.overlay{position:fixed;inset:0;background:rgba(255,255,255,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:30px;text-align:center;font-size:19px;font-weight:600;z-index:10}
+.spin{width:44px;height:44px;border:5px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.toast{position:fixed;left:12px;right:12px;bottom:18px;background:var(--ink);color:#fff;padding:14px 16px;font-size:16px;z-index:20}
+.toast.err{background:var(--red)}
+.consent{font-size:15px;background:var(--soft);padding:12px 14px;max-height:52vh;overflow:auto}
+.consent ul{padding-left:18px;margin:6px 0}
+.foot{margin-top:26px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.link{background:none;border:0;color:var(--ink);text-decoration:underline;font-weight:400;font-size:15px;min-height:40px;width:auto;padding:0;margin:6px 0 0}
+.chkline{display:flex;gap:10px;align-items:center;font-weight:400;margin-top:14px}
+.chkline input{width:26px;min-height:26px;height:26px;accent-color:var(--ink)}
+.hero{text-align:center;padding:34px 10px 26px;border-bottom:1px solid var(--line)}
+.hero .dot{width:84px;height:84px;border-radius:50%;margin:0 auto 16px;background:var(--green);box-shadow:0 0 0 12px #e6f4ec}
+.hero.bad .dot{background:var(--red);box-shadow:0 0 0 12px #fde6ea}
+.hero.idle .dot{background:#bbb;box-shadow:0 0 0 12px var(--soft)}
+.hero h1{font-size:30px;margin:6px 0}
+.hero.bad h1{color:var(--red)}
+.hero p{color:var(--mute);margin:6px auto 0;max-width:30ch}
+@media(prefers-reduced-motion:no-preference){.hero.ok .dot{animation:pl 2.4s infinite}@keyframes pl{50%{box-shadow:0 0 0 20px #f1faf4}}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="overlay" id="busy" hidden><div class="spin"></div><div id="busyT"></div></div>
+<div class="toast" id="toast" hidden></div>
+<script>
+'use strict';
+// ---------- ko'prik ----------
+let seq = 0; const cbs = {};
+window.__cb = (id, r) => { const f = cbs[id]; delete cbs[id]; if (f) f(r); };
+const A = (m, a = {}) => new Promise((res) => { const id = 'c' + (++seq); cbs[id] = res; Android.call(id, m, JSON.stringify(a)); });
+async function api(method, path, body) {
+  const r = await A('api', { method, path, body });
+  if (r.status === 401) { S.info = await A('info'); go('login'); toast('Qayta kiring', true); throw new Error('401'); }
+  if (r.status < 200 || r.status >= 300) throw new Error(r.body?.error || 'Xato');
+  return r.body;
+}
+
+// ---------- yordamchilar ----------
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const MIN = 60000;
+const hm = (t) => { if (!t) return '—'; const d = new Date(t + 5 * 3600000); return String(d.getUTCHours()).padStart(2, '0') + ':' + String(d.getUTCMinutes()).padStart(2, '0'); };
+const dur = (ms) => { const m = Math.max(0, Math.round(ms / MIN)); return m < 60 ? m + ' daq' : Math.floor(m / 60) + ' soat' + (m % 60 ? ' ' + (m % 60) + ' daq' : ''); };
+const DAYN = ['Ya', 'Du', 'Se', 'Cho', 'Pa', 'Ju', 'Sha'];
+const days = (s) => { const d = String(s || '').split(',').filter(Boolean).map(Number); if (d.join() === '1,2,3,4,5,6') return 'Du–Sha'; if (d.join() === '1,2,3,4,5') return 'Du–Ju'; return d.map((x) => DAYN[x]).join(', '); };
+let toastT;
+function toast(msg, err) { const t = $('#toast'); t.textContent = msg; t.className = 'toast' + (err ? ' err' : ''); t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => (t.hidden = true), err ? 5000 : 2800); }
+function busy(text) { $('#busy').hidden = !text; $('#busyT').textContent = text || ''; }
+async function step(text, fn) { busy(text); try { return await fn(); } finally { busy(null); } }
+
+// ---------- holat ----------
+const S = { info: null, st: null, checks: null, view: 'main', editUrl: false };
+const app = $('#app');
+function go(v) { S.view = v; render(); window.scrollTo(0, 0); }
+window.onBack = () => { if (S.view === 'ready' && S.st) go('main'); else A('home'); };
+window.onResumeApp = () => { if (S.view === 'ready' || S.view === 'main') refresh(); };
+
+async function boot() {
+  S.info = await A('info');
+  if (!S.info.loggedIn) return go('login');
+  await refresh(true);
+}
+
+async function refresh(first) {
+  S.info = await A('info');
+  if (!S.info.loggedIn) return go('login');
+  S.checks = await A('checks');
+  try { S.st = await api('GET', '/state'); } catch (e) { if (e.message === '401') return; if (!S.st) { toast(e.message, true); } }
+  if (first || S.view === 'login') {
+    if (S.st && !S.st.worker.consent) return go('consent');
+    if (!S.checks.ok) return go('ready');
+    return go('main');
+  }
+  render();
+}
+setInterval(() => { if (!document.hidden && S.view === 'main' && S.info?.loggedIn) refresh(); }, 30000);
+
+function render() {
+  const v = { login: vLogin, consent: vConsent, ready: vReady, main: vMain }[S.view] || vMain;
+  v();
+}
+
+// ---------- kirish ----------
+function vLogin() {
+  const url = S.info?.url || 'https://usta.185.196.215.134.sslip.io';
+  const showUrl = !url || S.editUrl;
+  app.innerHTML = `<div class="wrap" style="padding-top:40px">
+    <h1>Montajchi</h1><p class="mute">Kompaniya bergan login va parol bilan kiring.</p>
+    <form id="f">
+      <div ${showUrl ? '' : 'hidden'}><label for="url">Server manzili</label><input id="url" inputmode="url" autocapitalize="off" autocorrect="off" value="${esc(url)}" placeholder="https://nazorat.example.uz"></div>
+      <label for="lg">Login</label><input id="lg" autocapitalize="off" autocorrect="off" autocomplete="username" required>
+      <label for="pw">Parol</label><input id="pw" type="password" inputmode="numeric" autocomplete="current-password" required>
+      <p class="r" id="err"></p>
+      <button class="p" type="submit">Kirish</button>
+    </form>
+    ${showUrl ? '' : `<button class="link" id="eu">Server: ${esc(url)} — o'zgartirish</button>`}
+    <p class="mute sm" style="margin-top:22px">Bitta login faqat bitta telefonda ishlaydi. Yangi telefondan kirilsa, rahbar tasdiqlashi kerak.</p>
+  </div>`;
+  $('#eu')?.addEventListener('click', () => { S.editUrl = true; render(); });
+  $('#f').onsubmit = async (e) => {
+    e.preventDefault();
+    $('#err').textContent = '';
+    const u = ($('#url').value || url).trim();
+    if (!u) { $('#err').textContent = 'Server manzilini kiriting'; return; }
+    const r = await step('Kirilmoqda…', () => A('login', { url: u, login: $('#lg').value.trim(), password: $('#pw').value }));
+    if (r.status === 200) { S.editUrl = false; S.st = r.body; return refresh(true); }
+    $('#err').textContent = r.body?.error || 'Kirib bo\'lmadi';
+  };
+}
+
+// ---------- rozilik ----------
+function vConsent() {
+  const s = S.st.settings, name = S.st.worker.name;
+  app.innerHTML = `<div class="wrap">
+    <h1>Rozilik</h1>
+    <p class="mute sm">«Shaxsga doir ma'lumotlar to'g'risida»gi Qonun (O'RQ-547) bo'yicha</p>
+    <div class="consent">
+      <p>Men, <b>${esc(name)}</b>, ish beruvchim tomonidan quyidagi ma'lumotlarim yig'ilishi va qayta ishlanishiga roziman:</p>
+      <ul>
+        <li><b>Telefon joylashuvi (GPS)</b> — faqat ish kunlari, ish vaqtida (hozir: ${esc(days(s.work_days))}, ${esc(s.work_start)}–${esc(s.work_end)}). Ish vaqtidan tashqari joylashuv yig'ilmaydi va yuborilmaydi.</li>
+        <li>GPS yoqilgan yoki o'chirilganligi, batareya darajasi, telefon modeli.</li>
+      </ul>
+      <p><b>Maqsad:</b> ish vaqtida qayerda bo'lganim va qancha vaqt turganimni hisobga olish. Men ilovada hech narsa bosmayman, u fonda o'zi ishlaydi.</p>
+      <p>Ma'lumotlarni faqat kompaniya rahbariyati ko'radi, uchinchi shaxslarga berilmaydi.</p>
+      <p>Ish vaqtida GPS'ni o'chirsam, bu rahbarga darhol ma'lum bo'ladi. Bino ichida signal yo'qolishi yoki batareya tugashi alohida belgilanadi.</p>
+      <p>Men o'z ma'lumotlarim bilan tanishish, xatoni tuzattirish va rozilikni yozma ariza bilan qaytarib olish huquqiga egaman.</p>
+    </div>
+    <label class="chkline"><input type="checkbox" id="ok"> O'qidim va roziman</label>
+    <button class="p" id="go" disabled>Davom etish</button>
+    <button id="out">Chiqish</button>
+  </div>`;
+  $('#ok').onchange = (e) => ($('#go').disabled = !e.target.checked);
+  $('#go').onclick = async () => {
+    try { S.st = await step('Saqlanmoqda…', () => api('POST', '/consent', {})); S.checks = await A('checks'); go(S.checks.ok ? 'main' : 'ready'); } catch (e) { toast(e.message, true); }
+  };
+  $('#out').onclick = logout;
+}
+
+// ---------- telefon tayyormi ----------
+const BRAND_HELP = {
+  xiaomi: 'Xavfsizlik → Ilovalar → Ruxsatlar → Avtozapusk → Montajchi ni yoqing.',
+  redmi: 'Xavfsizlik → Ilovalar → Ruxsatlar → Avtozapusk → Montajchi ni yoqing.',
+  poco: 'Xavfsizlik → Ilovalar → Ruxsatlar → Avtozapusk → Montajchi ni yoqing.',
+  tecno: 'Phone Master → Avtozapusk boshqaruvi → Montajchi ni yoqing. Shuningdek «Fonda ishlash»ga ruxsat bering.',
+  infinix: 'Phone Master → Avtozapusk boshqaruvi → Montajchi ni yoqing. Shuningdek «Fonda ishlash»ga ruxsat bering.',
+  itel: 'Phone Master → Avtozapusk → Montajchi ni yoqing.',
+  honor: 'Sozlamalar → Batareya → Ilovalarni ishga tushirish → Montajchi: «Avtomatik»ni o\'chirib, uchala tugmani yoqing.',
+  huawei: 'Sozlamalar → Batareya → Ilovalarni ishga tushirish → Montajchi: «Avtomatik»ni o\'chirib, uchala tugmani yoqing.',
+  samsung: 'Sozlamalar → Batareya → Fon cheklovlari → «Hech qachon uxlamaydigan ilovalar»ga Montajchi ni qo\'shing.',
+  oppo: 'Sozlamalar → Ilovalar → Montajchi → Batareya → «Fonda ishlashga ruxsat» va «Avtozapusk».',
+  realme: 'Sozlamalar → Ilovalar → Montajchi → Batareya → «Fonda ishlashga ruxsat» va «Avtozapusk».',
+  vivo: 'i Manager → Ilovalar → Avtozapusk → Montajchi ni yoqing.',
+};
+function vReady() {
+  const c = S.checks;
+  const items = [
+    ['gps', c.gps, 'GPS yoqilgan', 'Joylashuv xizmati doim yoqiq turishi kerak'],
+    ['perm', c.perm, 'Joylashuvga ruxsat', '«Ilova ishlatilayotganda» yoki «Har doim»'],
+    ['bg', c.bg, '«Har doim ruxsat berish»', 'Joylashuv → «Har doim ruxsat berish» ni tanlang'],
+    ['battery_opt', !c.battery_opt, 'Batareya tejash o\'chirilgan', c.restricted ? 'Ilova sozlamalari → Batareya → «Cheklanmagan»' : '«Ruxsat berish» ni bosing'],
+    ['notif', c.notif, 'Bildirishnomalar', 'GPS o\'chirilsa ogohlantirish uchun'],
+  ];
+  const brand = Object.keys(BRAND_HELP).find((b) => c.brand.includes(b));
+  app.innerHTML = `<div class="wrap">
+    <h1>Telefon tayyormi?</h1>
+    <p class="mute">Hamma qator yashil bo'lsin. Aks holda telefon ilovani o'chirib qo'yadi va kuzatuv uzilib qoladi. Bir marta sozlansa, keyin hech narsa qilish shart emas.</p>
+    <ul class="chk">
+      ${items.map(([k, ok, t, h]) => `<li class="${ok ? 'ok' : 'no'}"><span class="ic">${ok ? '✓' : '✗'}</span><div>${t}${ok ? '' : `<small>${h}</small>`}</div>${ok ? '' : `<button class="s" data-fix="${k}">Sozlash</button>`}</li>`).join('')}
+      <li class="${c.autostart ? 'ok' : 'no'}"><span class="ic">${c.autostart ? '✓' : '✗'}</span><div>Avtozapusk / fonda ishlash<small>${esc(brand ? BRAND_HELP[brand] : 'Telefon sozlamalarida Montajchi uchun avtozapusk va fonda ishlashga ruxsat bering.')}</small>
+        <label class="chkline" style="margin-top:6px"><input type="checkbox" id="as" ${c.autostart ? 'checked' : ''}> Yoqdim</label></div><button class="s" data-fix="autostart">Ochish</button></li>
+      ${c.alarm === false ? `<li class="no"><span class="ic">!</span><div>Aniq budilnik<small>Ish vaqti boshida o'z-o'zidan yoqilishi uchun</small></div><button class="s" data-fix="alarm">Sozlash</button></li>` : ''}
+    </ul>
+    <button class="p" id="go">${c.ok ? 'Tayyor — davom etish' : 'Keyinroq sozlayman'}</button>
+    <p class="mute sm">Telefon: ${esc(S.info.model)} · ilova ${esc(S.info.version)}</p>
+  </div>`;
+  app.querySelectorAll('[data-fix]').forEach((b) => (b.onclick = async () => { S.checks = await A('fix', { item: b.dataset.fix }); render(); }));
+  $('#as').onchange = async (e) => { S.checks = await A('autostart', { done: e.target.checked }); render(); };
+  $('#go').onclick = () => { A('sync'); go('main'); };
+}
+
+// ---------- asosiy: montajchi hech narsa bosmaydi, faqat holatni ko'radi ----------
+function vMain() {
+  const st = S.st, info = S.info, c = S.checks;
+  if (!st) { app.innerHTML = `<div class="wrap"><p>Server bilan aloqa yo'q.</p><button id="rt">Qayta urinish</button><button id="out">Chiqish</button></div>`; $('#rt').onclick = () => refresh(true); $('#out').onclick = logout; return; }
+  const s = st.settings;
+  const inWin = info.inWindow;
+  const bad = c && !c.ok;
+  let big, cls, sub;
+  if (!inWin) { big = 'Ish vaqti emas'; cls = 'idle'; sub = `Kuzatuv ${days(s.work_days)} kunlari ${s.work_start} da o'zi yoqiladi. Hech narsa qilish shart emas.`; }
+  else if (!info.gps) { big = "GPS o'chiq!"; cls = 'bad'; sub = "Darhol yoqing — rahbarga xabar ketdi."; }
+  else if (!info.tracking) { big = 'Kuzatuv ishlamayapti'; cls = 'bad'; sub = 'Telefon sozlamalarini tuzating.'; }
+  else { big = 'Kuzatuv yoqilgan'; cls = 'ok'; sub = `Ilova fonda o'zi ishlaydi, ${s.work_end} da o'chadi. Ilovani yopsangiz ham bo'ladi.`; }
+  const syncTxt = info.lastSync ? 'Ma\'lumot yuborildi ' + hm(info.lastSync) : 'Hali yuborilmadi';
+  app.innerHTML = `
+    <div class="top"><div><b>${esc(st.worker.name)}</b><span class="mute sm">Ish vaqti ${esc(days(s.work_days))}, ${esc(s.work_start)}–${esc(s.work_end)}</span></div></div>
+    <div class="wrap">
+      <div class="hero ${cls}"><div class="dot"></div><h1>${big}</h1><p>${esc(sub)}</p>
+        ${inWin && !info.gps ? '<button class="red" id="fgps">GPS\'ni yoqish</button>' : ''}</div>
+      ${bad ? `<div class="banner warn">Telefon to'liq sozlanmagan — kuzatuv uzilib qolishi mumkin.<button id="fready">Tuzatish</button></div>` : ''}
+      ${info.lastError && info.queued > 30 ? `<div class="banner warn">Internet yo'q: ma'lumot telefonda saqlanmoqda (${info.queued}). Internet ulanganda o'zi yuboriladi.</div>` : ''}
+      ${inWin && st.today ? `<div class="stats"><div><b>${String(st.today.km).replace('.', ',')}</b><span>km bugun</span></div><div><b>${st.today.first ? hm(st.today.first) : '—'}</b><span>kuzatuv boshlandi</span></div></div>` : ''}
+      <div class="foot">${syncTxt}${info.queued ? ` · navbatda ${info.queued}` : ''}
+        <div class="row" style="margin-top:8px"><button class="s" id="sync">Yangilash</button><button class="s" id="ready">Telefon sozlamalari</button><button class="s" id="out">Chiqish</button></div></div>
+    </div>`;
+  $('#fgps')?.addEventListener('click', () => A('fix', { item: 'gps' }));
+  $('#fready')?.addEventListener('click', () => go('ready'));
+  $('#ready').onclick = async () => { S.checks = await A('checks'); go('ready'); };
+  $('#sync').onclick = async () => { await step('Yangilanmoqda…', async () => { await A('sync'); await refresh(); }); };
+  $('#out').onclick = logout;
+}
+
+async function logout() {
+  if (!confirm('Ilovadan chiqasizmi? Chiqsangiz kuzatuv to\'xtaydi va rahbarga ko\'rinadi.')) return;
+  await step('Chiqilmoqda…', () => A('logout'));
+  S.st = null; S.info = await A('info'); go('login');
+}
+
+boot();
+</script>
+</body>
+</html>

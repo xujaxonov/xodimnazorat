@@ -1,0 +1,38 @@
+apply plugin: 'com.android.application'
+
+def ks = rootProject.file('keystore/keystore.properties')
+def kp = new Properties()
+if (ks.exists()) ks.withInputStream { kp.load(it) }
+
+android {
+    namespace 'uz.camerasamarkand.montajchi'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'uz.camerasamarkand.montajchi'
+        minSdk 26
+        targetSdk 35
+        versionCode 2
+        versionName '1.1.0'
+    }
+    signingConfigs {
+        release {
+            if (ks.exists()) {
+                storeFile rootProject.file('keystore/' + kp['file'])
+                storePassword kp['password']
+                keyAlias kp['alias']
+                keyPassword kp['password']
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (ks.exists()) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint { abortOnError false; checkReleaseBuilds false }
+}

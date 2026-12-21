@@ -1,0 +1,78 @@
+# iPhone ilovasi: GitHub'ning Mac kompyuterida yig'iladi va TestFlight'ga yuklanadi.
+# Secrets (Settings → Secrets and variables → Actions):
+#   TEAM_ID        — Apple Developer Team ID (10 belgi)
+#   ASC_KEY_ID     — App Store Connect API kalit ID
+#   ASC_ISSUER_ID  — App Store Connect Issuer ID
+#   ASC_KEY_P8     — .p8 faylining to'liq matni
+# Secrets bo'lmasa faqat kompilyatsiya tekshiriladi (imzosiz).
+name: iOS
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ios/**'
+      - '.github/workflows/ios.yml'
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    env:
+      TEAM_ID: ${{ secrets.TEAM_ID }}
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Xcode va XcodeGen
+        run: |
+          xcodebuild -version
+          brew install xcodegen
+          cd ios && xcodegen generate
+
+      - name: Kompilyatsiya tekshiruvi (imzosiz)
+        run: |
+          cd ios
+          xcodebuild -project Montajchi.xcodeproj -scheme Montajchi -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+
+      - name: Arxiv (imzolangan)
+        if: env.ASC_KEY_ID != ''
+        run: |
+          printf '%s' "$ASC_KEY_P8" > "$RUNNER_TEMP/AuthKey.p8"
+          cd ios
+          xcodebuild -project Montajchi.xcodeproj -scheme Montajchi -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/Montajchi.xcarchive" archive \
+            DEVELOPMENT_TEAM="$TEAM_ID" CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/AuthKey.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+
+      - name: TestFlight'ga yuklash
+        if: env.ASC_KEY_ID != ''
+        run: |
+          cat > "$RUNNER_TEMP/export.plist" <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>$TEAM_ID</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          EOF
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Montajchi.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/export.plist" -exportPath "$RUNNER_TEMP/out" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/AuthKey.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          echo "Yuklandi: build $GITHUB_RUN_NUMBER. App Store Connect → TestFlight'da 10–30 daqiqada paydo bo'ladi."
+
+      - name: Kalitni o'chirish
+        if: always()
+        run: rm -f "$RUNNER_TEMP/AuthKey.p8"

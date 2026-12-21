@@ -1,0 +1,35 @@
+# XcodeGen: `xcodegen generate` -> Montajchi.xcodeproj (Mac'da yoki GitHub Actions'da)
+name: Montajchi
+options:
+  bundleIdPrefix: uz.camerasamarkand
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    MARKETING_VERSION: "1.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+targets:
+  Montajchi:
+    type: application
+    platform: iOS
+    sources:
+      - path: Montajchi
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: uz.camerasamarkand.montajchi
+        PRODUCT_NAME: Montajchi
+        INFOPLIST_FILE: Montajchi/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_BITCODE: NO
+schemes:
+  Montajchi:
+    build:
+      targets:
+        Montajchi: all
+    archive:
+      config: Release

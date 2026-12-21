@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T08:54:42.667Z",
+  "title": "Design System: Montajchi nazorat",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#21201f",
+        "tonalRamp": [
+          "#272625",
+          "#444240",
+          "#615e5b",
+          "#7e7a77",
+          "#9c9996",
+          "#bab8b5",
+          "#d7d6d5",
+          "#f3f2f2"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#3a3936",
+        "tonalRamp": [
+          "#282725",
+          "#454340",
+          "#62605b",
+          "#7f7d76",
+          "#9d9b95",
+          "#bab9b5",
+          "#d8d7d5",
+          "#f3f2f2"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Mute",
+        "canonical": "#6b6964",
+        "tonalRamp": [
+          "#282725",
+          "#454340",
+          "#62605b",
+          "#7f7c76",
+          "#9c9a96",
+          "#bab9b5",
+          "#d8d7d5",
+          "#f3f2f2"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Faint",
+        "canonical": "#a9a6a0",
+        "tonalRamp": [
+          "#282724",
+          "#46433f",
+          "#63605a",
+          "#807c74",
+          "#9e9b94",
+          "#bbb9b4",
+          "#d8d7d4",
+          "#f3f2f2"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Warm Ground",
+        "canonical": "#f2f1ee",
+        "tonalRamp": [
+          "#2b2921",
+          "#4b4739",
+          "#6b6552",
+          "#8b836a",
+          "#a7a08b",
+          "#c1bcae",
+          "#dcd9d1",
+          "#f4f3f1"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e7e5e0",
+        "tonalRamp": [
+          "#2b2821",
+          "#4b463a",
+          "#6a6352",
+          "#8a816b",
+          "#a69f8c",
+          "#c1bbaf",
+          "#dbd8d1",
+          "#f4f3f1"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "map-ground": {
+        "role": "neutral",
+        "displayName": "Map Ground",
+        "canonical": "#e9e7e2",
+        "tonalRamp": [
+          "#2b2921",
+          "#4b4639",
+          "#6b6451",
+          "#8b826a",
+          "#a79f8b",
+          "#c1bcae",
+          "#dcd9d1",
+          "#f4f3f1"
+        ]
+      },
+      "road": {
+        "role": "neutral",
+        "displayName": "Road Grey",
+        "canonical": "#cfccc6",
+        "tonalRamp": [
+          "#2a2723",
+          "#48443d",
+          "#666156",
+          "#857e70",
+          "#a29c90",
+          "#bebab1",
+          "#dad7d3",
+          "#f3f3f1"
+        ]
+      },
+      "taxi-yellow": {
+        "role": "primary",
+        "displayName": "Taxi Yellow",
+        "canonical": "#fce000",
+        "tonalRamp": [
+          "#4d4400",
+          "#857600",
+          "#bda800",
+          "#f5da00",
+          "#ffe833",
+          "#ffef70",
+          "#fff6ad",
+          "#fffce5"
+        ]
+      },
+      "yellow-soft": {
+        "role": "primary",
+        "displayName": "Soft Taxi Yellow",
+        "canonical": "#fff6b8",
+        "tonalRamp": [
+          "#4d4300",
+          "#857400",
+          "#bda500",
+          "#f5d600",
+          "#ffe533",
+          "#ffed70",
+          "#fff5ad",
+          "#fffce5"
+        ]
+      },
+      "orange": {
+        "role": "secondary",
+        "displayName": "Overstay Orange",
+        "canonical": "#f08a24",
+        "tonalRamp": [
+          "#482605",
+          "#7c4208",
+          "#b15e0c",
+          "#e57a10",
+          "#f29940",
+          "#f6b879",
+          "#fad6b3",
+          "#fdf2e7"
+        ]
+      },
+      "orange-soft": {
+        "role": "secondary",
+        "displayName": "Soft Overstay Orange",
+        "canonical": "#fff1e3",
+        "tonalRamp": [
+          "#4d2600",
+          "#854200",
+          "#bd5e00",
+          "#f57a00",
+          "#ff9933",
+          "#ffb870",
+          "#ffd6ad",
+          "#fff2e5"
+        ]
+      },
+      "orange-ink": {
+        "role": "secondary",
+        "displayName": "Burnt Orange Ink",
+        "canonical": "#9a5008",
+        "tonalRamp": [
+          "#492604",
+          "#7e4107",
+          "#b35d09",
+          "#e9790c",
+          "#f5983d",
+          "#f8b777",
+          "#fbd6b1",
+          "#fef2e7"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Alarm Red",
+        "canonical": "#d92d20",
+        "tonalRamp": [
+          "#430e0a",
+          "#741811",
+          "#a42218",
+          "#d52c1f",
+          "#e5584d",
+          "#ed8a83",
+          "#f5bcb8",
+          "#fceae9"
+        ]
+      },
+      "red-soft": {
+        "role": "secondary",
+        "displayName": "Soft Alarm Red",
+        "canonical": "#fdecea",
+        "tonalRamp": [
+          "#460d07",
+          "#79170c",
+          "#ac2110",
+          "#e02b15",
+          "#ed5645",
+          "#f3897d",
+          "#f8bcb4",
+          "#fdeae8"
+        ]
+      },
+      "green": {
+        "role": "tertiary",
+        "displayName": "Live Green",
+        "canonical": "#1f9d55",
+        "tonalRamp": [
+          "#0d4023",
+          "#166f3c",
+          "#1f9e55",
+          "#28cc6f",
+          "#55dd8f",
+          "#88e7b1",
+          "#bbf2d2",
+          "#eafbf1"
+        ]
+      },
+      "place-blue": {
+        "role": "tertiary",
+        "displayName": "Place Blue",
+        "canonical": "#3d7bf7",
+        "tonalRamp": [
+          "#031b49",
+          "#052e7f",
+          "#0741b5",
+          "#0a55eb",
+          "#3b7af7",
+          "#76a2f9",
+          "#b1cafc",
+          "#e7eefe"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Sub-page titles and login heading."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Sheet and dialog titles; installer name in the day sheet."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Rows, forms, trip stop names; tabular numerals always."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Status lines, chips, field labels, table headers, durations."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet-float",
+        "value": "0 6px 24px rgba(33,32,31,.12), 0 1px 3px rgba(33,32,31,.08)",
+        "purpose": "Floating sheets, nav and brand pills, banner, zoom, dialogs, toasts, login card, map tooltips."
+      },
+      {
+        "name": "small-lift",
+        "value": "0 2px 8px rgba(33,32,31,.10)",
+        "purpose": "Cards, active segment, pills and inputs on the sub-page ground."
+      },
+      {
+        "name": "marker-drop",
+        "value": "0 3px 10px rgba(0,0,0,.3)",
+        "purpose": "Installer pins on the map."
+      },
+      {
+        "name": "marker-drop-small",
+        "value": "0 2px 6px rgba(0,0,0,.25)",
+        "purpose": "ETA bubbles and waypoint markers."
+      },
+      {
+        "name": "selection-halo",
+        "value": "0 0 0 5px #fce000",
+        "purpose": "Selected pin and active waypoint (combined with marker drop and a scale-up)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(.22,1,.36,1)",
+        "purpose": "Sheet slide-in (.35s), pin selection scale (.2s), drawer slide, waypoint pop."
+      },
+      {
+        "name": "state-fast",
+        "value": ".15s",
+        "purpose": "Background and border-colour transitions on buttons, rows, fields."
+      },
+      {
+        "name": "press",
+        "value": "transform .1s, scale(.97)",
+        "purpose": "Button press feedback."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: no-preference gate",
+        "purpose": "Waypoint pop and drawer slide only animate when motion is allowed."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1100px"
+      },
+      {
+        "name": "one-column",
+        "value": "960px"
+      },
+      {
+        "name": "phone",
+        "value": "820px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Taxi-yellow pill for the one primary action in a context (Kirish, Excel, Saqlash).",
+      "html": "<button class=\"ds-btn-p\">Saqlash</button>",
+      "css": ":host{--ink:#21201f;--ink2:#3a3936;--mute:#6b6964;--ground:#f2f1ee;--line:#e7e5e0;--yellow:#fce000;--yellow-soft:#fff6b8;--orange:#f08a24;--orange-soft:#fff1e3;--red:#d92d20;--red-soft:#fdecea;--green:#1f9d55;--blue:#3d7bf7;--sh:0 6px 24px rgba(33,32,31,.12),0 1px 3px rgba(33,32,31,.08);--sh-s:0 2px 8px rgba(33,32,31,.10);--f:Onest,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif} .ds-btn-p{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:0;border-radius:999px;font:600 15px var(--f);cursor:pointer;transition:background .15s,transform .1s;background:var(--yellow);color:var(--ink)} .ds-btn-p:hover{background:#f2d700} .ds-btn-p:active{transform:scale(.97)} .ds-btn-p:focus-visible{outline:3px solid var(--ink);outline-offset:2px}"
+    },
+    {
+      "name": "Neutral Button",
+      "kind": "button",
+      "refersTo": "button-neutral",
+      "description": "Default warm-ground pill for secondary actions.",
+      "html": "<button class=\"ds-btn\">Bekor qilish</button>",
+      "css": ":host{--ink:#21201f;--ink2:#3a3936;--mute:#6b6964;--ground:#f2f1ee;--line:#e7e5e0;--yellow:#fce000;--yellow-soft:#fff6b8;--orange:#f08a24;--orange-soft:#fff1e3;--red:#d92d20;--red-soft:#fdecea;--green:#1f9d55;--blue:#3d7bf7;--sh:0 6px 24px rgba(33,32,31,.12),0 1px 3px rgba(33,32,31,.08);--sh-s:0 2px 8px rgba(33,32,31,.10);--f:Onest,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:0;border-radius:999px;font:600 15px var(--f);cursor:pointer;transition:background .15s,transform .1s;background:var(--ground);color:var(--ink)} .ds-btn:hover{background:#e8e6e1} .ds-btn:active{transform:scale(.97)} .ds-btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Red-soft pill for destructive actions.",
+      "html": "<button class=\"ds-btn-red\">O'chirish</button>",
+      "css": ":host{--ink:#21201f;--ink2:#3a3936;--mute:#6b6964;--ground:#f2f1ee;--line:#e7e5e0;--yellow:#fce000;--yellow-soft:#fff6b8;--orange:#f08a24;--orange-soft:#fff1e3;--red:#d92d20;--red-soft:#fdecea;--green:#1f9d55;--blue:#3d7bf7;--sh:0 6px 24px rgba(33,32,31,.12),0 1px 3px rgba(33,32,31,.08);--sh-s:0 2px 8px rgba(33,32,31,.10);--f:Onest,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif} .ds-btn-red{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:0;border-radius:999px;font:600 15px var(--f);cursor:pointer;transition:background .15s,transform .1s;background:var(--red-soft);color:var(--red)} .ds-btn-red:hover{background:#fadad7} .ds-btn-red:focus-visible{outline:3px solid var(--ink);outline-offset:2px}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Pill search with leading stroke icon, top of the installer sheet.",
+      "html": "<label class=\"ds-search\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg><input placeholder=\"Usta qidirish\"></label>",
+      "css": ":host{--ink:#21201f;--ink2:#3a3936;--mute:#6b6964;--ground:#f2f1ee;--line:#e7e5e0;--yellow:#fce000;--yellow-soft:#fff6b8;--orange:#f08a24;--orange-soft:#fff1e3;--red:#d92d20;--red-soft:#fdecea;--green:#1f9d55;--blue:#3d7bf7;--sh:0 6px 24px rgba(33,32,31,.12),0 1px 3px rgba(33,32,31,.08);--sh-s:0 2px 8px rgba(33,32,31,.10);--f:Onest,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif} .ds-search{position:relative;display:block;width:320px} .ds-search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#a9a6a0} .ds-search input{box-sizing:border-box;width:100%;min-height:44px;padding:0 14px 0 42px;border:2px solid transparent;border-radius:999px;background:var(--ground);font:15px var(--f);color:var(--ink);transition:border-color .15s,background .15s} .ds-search input:hover{background:#ebe9e5} .ds-search input:focus{outline:none;border-color:var(--ink);background:#fff} .ds-search input::placeholder{color:var(--mute)}"
+    },
+    {
+      "name": "Floating Nav",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "White floating pill nav over the map; active item in taxi yellow.",
+      "html": "<nav class=\"ds-nav\"><a class=\"on\" href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z\"/><path d=\"M9 3v15M15 6v15\"/></svg>Xarita</a><a href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"8\" r=\"4\"/><path d=\"M2 21c0-4 3-6 7-6s7 2 7 6\"/></svg>Ustalar<i></i></a><a href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>Joylar</a></nav>",
+      "css": ":host{--ink:#21201f;--ink2:#3a3936;--mute:#6b6964;--ground:#f2f1ee;--line:#e7e5e0;--yellow:#fce000;--yellow-soft:#fff6b8;--orange:#f08a24;--orange-soft:#fff1e3;--red:#d92d20;--red-soft:#fdecea;--green:#1f9d55;--blue:#3d7bf7;--sh:0 6px 24px rgba(33,32,31,.12),0 1px 3px rgba(33,32,31,.08);--sh-s:0 2px 8px rgba(33,32,31,.10);--f:Onest,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif} .ds-nav{display:inline-flex;gap:2px;height:52px;padding:6px;box-sizing:border-box;background:#fff;border-radius:999px;box-shadow:var(--sh);font-family:var(--f)} .ds-nav a{position:relative;display:flex;align-items:center;gap:7px;padding:0 15px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;color:var(--ink2)} .ds-nav a:hover{background:var(--ground);color:var(--ink)} .ds-nav a.on{background:var(--yellow);color:var(--ink)} .ds-nav a:focus-visible{outline:3px solid var(--ink);outline-offset:2px} .ds-nav i{position:absolute;top:7px;right:8px;width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 2px #fff}"
+    },
+    {
+      "name": "Status Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Inline summary line of pills; colour only for state.",
+      "html": "<div class=\"ds-chips\"><span class=\"ds-chip ok\"><i></i>6/6 signal beryapti</span><span class=\"ds-chip\">83 km</span><span class=\"ds-chip or\">2 ta 15+ daq</span><span class=\"ds-chip red\">3 diqqat</span></div>",
+      "css": ":host{--ink:#21201f;--ink2:#3a3936;--mute:#6b6964;--ground:#f2f1ee;--line:#e7e5e0;--yellow:#fce000;--yellow-soft:#fff6b8;--orange:#f08a24;--orange-soft:#fff1e3;--red:#d92d20;--red-soft:#fdecea;--green:#1f9d55;--blue:#3d7bf7;--sh:0 6px 24px rgba(33,32,31,.12),0 1px 3px rgba(33,32,31,.08);--sh-s:0 2px 8px rgba(33,32,31,.10);--f:Onest,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif} .ds-chips{display:flex;flex-wrap:wrap;gap:6px;font-family:var(--f)} .ds-chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;background:var(--ground);color:var(--ink);font-size:13px;font-weight:600;font-variant-numeric:tabular-nums} .ds-chip i{width:8px;height:8px;border-radius:50%;background:currentColor} .ds-chip.ok{background:#e6f5ec;color:var(--green)} .ds-chip.or{background:var(--orange-soft);color:#9a5008} .ds-chip.red{background:var(--red-soft);color:var(--red)}"
+    },
+    {
+      "name": "Installer Row",
+      "kind": "custom",
+      "refersTo": "installer-row-selected",
+      "description": "Signature list row: state-coloured avatar, name, status line, km, day bar with now tick.",
+      "html": "<button class=\"ds-wr sel\"><span class=\"ds-av red\">DS<i></i></span><span class=\"nm\">Diyorbek Sobirov</span><span class=\"km\">10 km</span><span class=\"st\">Turibdi 1 soat 50 daq · Registon</span><span class=\"bar\"><b style=\"left:0;width:18%;background:#cfccc6\"></b><b style=\"left:18%;width:22%;background:#f08a24\"></b><b style=\"left:40%;width:12%;background:#3d7bf7\"></b><b style=\"left:52%;width:26%;background:#d92d20\"></b><u style=\"left:78%\"></u></span></button>",
+      "css": ":host{--ink:#21201f;--ink2:#3a3936;--mute:#6b6964;--ground:#f2f1ee;--line:#e7e5e0;--yellow:#fce000;--yellow-soft:#fff6b8;--orange:#f08a24;--orange-soft:#fff1e3;--red:#d92d20;--red-soft:#fdecea;--green:#1f9d55;--blue:#3d7bf7;--sh:0 6px 24px rgba(33,32,31,.12),0 1px 3px rgba(33,32,31,.08);--sh-s:0 2px 8px rgba(33,32,31,.10);--f:Onest,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif} .ds-wr{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 12px;align-items:center;width:340px;padding:10px;border:0;border-radius:16px;background:none;color:var(--ink);font:15px/1.45 var(--f);text-align:left;cursor:pointer;font-variant-numeric:tabular-nums;transition:background .15s} .ds-wr:hover{background:var(--ground)} .ds-wr.sel{background:var(--yellow-soft)} .ds-wr:focus-visible{outline:3px solid var(--ink);outline-offset:2px} .ds-av{position:relative;grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700} .ds-av.red{background:var(--red)} .ds-av i{position:absolute;right:-1px;bottom:-1px;width:13px;height:13px;border-radius:50%;background:var(--green);border:2.5px solid #fff;box-sizing:border-box} .ds-wr .nm{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .ds-wr .km{grid-row:1;grid-column:3;font-size:13px;font-weight:700} .ds-wr .st{grid-column:2;font-size:13px;font-weight:600;color:var(--red);white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .ds-wr .bar{grid-column:2/4;position:relative;height:6px;margin-top:4px;border-radius:3px;background:var(--ground);overflow:hidden} .ds-wr .bar b{position:absolute;top:0;bottom:0} .ds-wr .bar u{position:absolute;top:0;bottom:0;width:3px;background:var(--yellow);box-shadow:0 0 0 1px var(--ink)}"
+    },
+    {
+      "name": "Pin with ETA Bubble",
+      "kind": "custom",
+      "refersTo": "eta-bubble",
+      "description": "Signature map marker: initials pin plus a dwell-time bubble coloured by state.",
+      "html": "<div class=\"ds-map\"><div class=\"ds-pin\">ON<span class=\"ds-eta\">12 daq</span></div><div class=\"ds-pin or\">AR<span class=\"ds-eta or\">38 daq</span></div><div class=\"ds-pin red\">BA<span class=\"ds-eta red\">1:50 soat</span></div></div>",
+      "css": ":host{--ink:#21201f;--ink2:#3a3936;--mute:#6b6964;--ground:#f2f1ee;--line:#e7e5e0;--yellow:#fce000;--yellow-soft:#fff6b8;--orange:#f08a24;--orange-soft:#fff1e3;--red:#d92d20;--red-soft:#fdecea;--green:#1f9d55;--blue:#3d7bf7;--sh:0 6px 24px rgba(33,32,31,.12),0 1px 3px rgba(33,32,31,.08);--sh-s:0 2px 8px rgba(33,32,31,.10);--f:Onest,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif} .ds-map{display:flex;gap:120px;padding:28px 24px 16px;background:#e9e7e2;border-radius:20px;font-family:var(--f)} .ds-pin{position:relative;display:grid;place-items:center;width:40px;height:40px;box-sizing:border-box;border-radius:50%;background:var(--ink);border:3px solid #fff;color:#fff;font:800 13px var(--f);box-shadow:0 3px 10px rgba(0,0,0,.3);transition:transform .2s cubic-bezier(.22,1,.36,1)} .ds-pin:hover{transform:scale(1.18);box-shadow:0 0 0 5px var(--yellow),0 3px 10px rgba(0,0,0,.3)} .ds-pin.or{background:var(--orange);color:var(--ink)} .ds-pin.red{background:var(--red)} .ds-eta{position:absolute;left:30px;top:-12px;height:24px;padding:0 9px;border-radius:999px;background:var(--ink);color:#fff;font:800 13px/24px var(--f);white-space:nowrap;font-variant-numeric:tabular-nums;box-shadow:0 2px 6px rgba(0,0,0,.25)} .ds-eta.or{background:var(--orange);color:var(--ink)} .ds-eta.red{background:var(--red)}"
+    },
+    {
+      "name": "Trip Route",
+      "kind": "custom",
+      "refersTo": "sheet",
+      "description": "Signature day view: numbered waypoints on an ink rail, dashed road legs, state-filled stops.",
+      "html": "<ol class=\"ds-trip\"><li><time>08:42</time><span class=\"rail\"><b>1</b></span><span class=\"tx\"><strong>Ombor</strong><small>25 daq</small></span></li><li class=\"road\"><time>09:07</time><span class=\"rail\"></span><span class=\"tx\">Yo'lda · 4,2 km</span></li><li class=\"on\"><time>09:21</time><span class=\"rail\"><b class=\"warn\">2</b></span><span class=\"tx\"><strong>Registon ko'chasi</strong><small>38 daq</small></span></li><li><time>10:05</time><span class=\"rail\"><b class=\"bad\">3</b></span><span class=\"tx\"><strong>Hotel Diyor</strong><small>1 soat 50 daq</small></span></li></ol>",
+      "css": ":host{--ink:#21201f;--ink2:#3a3936;--mute:#6b6964;--ground:#f2f1ee;--line:#e7e5e0;--yellow:#fce000;--yellow-soft:#fff6b8;--orange:#f08a24;--orange-soft:#fff1e3;--red:#d92d20;--red-soft:#fdecea;--green:#1f9d55;--blue:#3d7bf7;--sh:0 6px 24px rgba(33,32,31,.12),0 1px 3px rgba(33,32,31,.08);--sh-s:0 2px 8px rgba(33,32,31,.10);--f:Onest,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif} .ds-trip{list-style:none;margin:0;padding:12px 16px;width:360px;background:#fff;border-radius:20px;box-shadow:var(--sh);font:15px/1.45 var(--f);color:var(--ink);font-variant-numeric:tabular-nums} .ds-trip li{display:grid;grid-template-columns:52px 28px minmax(0,1fr);gap:0 10px;cursor:pointer} .ds-trip time{padding-top:13px;font-weight:700;font-size:14px;text-align:right} .ds-trip .rail{position:relative;display:flex;justify-content:center} .ds-trip .rail::before{content:\"\";position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:var(--ink)} .ds-trip li:first-child .rail::before{top:18px} .ds-trip li:last-child .rail::before{bottom:calc(100% - 18px)} .ds-trip .rail b{position:relative;z-index:1;display:grid;place-items:center;box-sizing:border-box;width:26px;height:26px;margin-top:10px;border-radius:50%;background:#fff;border:3px solid var(--ink);font-size:11px;font-weight:800} .ds-trip .rail b.warn{background:var(--orange);border-color:var(--orange)} .ds-trip .rail b.bad{background:var(--red);border-color:var(--red);color:#fff} .ds-trip .tx{padding:9px 10px 10px;margin:2px 0;border-radius:14px} .ds-trip .tx strong{display:block;font-weight:700} .ds-trip .tx small{display:block;margin-top:5px;font-size:13px;color:var(--mute)} .ds-trip li:hover .tx,.ds-trip li.on .tx{background:var(--ground)} .ds-trip li.on .tx{box-shadow:inset 0 0 0 2px var(--ink)} .ds-trip li.road time{font-weight:500;font-size:13px;color:var(--mute);padding-top:6px} .ds-trip li.road .rail::before{background:repeating-linear-gradient(var(--ink) 0 5px,transparent 5px 9px)} .ds-trip li.road .tx{padding:5px 10px;font-size:13px;color:var(--mute)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Dispatcher's Map",
+    "overview": "The panel is a taxi-dispatch map, not a report. On the home view one live map fills the whole screen, and everything else floats over it on white rounded sheets with a soft shadow: a pill nav top-left, the installer list in a left sheet, and the selected installer's day in a right sheet. The manager scans pins and their time bubbles first and reads text second. The world is Yandex Go / Yandex Maps: warm off-white, near-black ink, and one taxi yellow that marks what is active, selected, or \"now\".\n\nThe density is calm on purpose. Each installer is one row (avatar in status colour, name, one status line, a thin day bar), and state is carried by colour on a few small marks: orange for 15+ minutes standing, red for 60+ minutes, GPS off, or lost signal. Everything else stays ink and grey, so the colour that does appear is always a signal. The world replaces the old black-ruled editorial page and the grey KPI-card dashboard.\n\nThe sub-pages (Ustalar, Joylar, Hisobot, Sozlamalar) deliberately leave the map. They are ordinary pages on the warm ground (#f2f1ee) with white cards, because admin tables and forms read better on a calm surface. Only the home (Xarita) floats over the map. This difference is intentional, not drift.",
+    "keyCharacteristics": [
+      "Full-bleed live map on the home view. Every control floats over it on white sheets (20px radius, soft two-layer shadow).",
+      "Pill-shaped everything: buttons, nav, chips, search, segmented controls, ETA bubbles. Interactive targets are at least 44px tall.",
+      "One yellow for active, selected, primary, and \"now\". Orange and red are reserved for time-based alarm states.",
+      "Onest throughout, tabular numerals everywhere, weights 400 to 800 and no second family.",
+      "The selected day is drawn as a taxi trip: numbered waypoints on an ink rail, with dashed road segments between stops."
+    ],
+    "rules": [
+      {
+        "name": "The Colour Is a Signal Rule",
+        "body": "Orange means 15+ minutes and red means 60+ minutes, GPS off, or no signal. They are never used for decoration, branding, or emphasis. If something is not in an alarm state, it is ink or grey.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Yellow Rule",
+        "body": "Yellow marks one thing per context: the active nav item, the selected installer, the primary button, or \"now\". It never fills large areas. Only the soft tint does that, on a selected row or an info panel.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink-on-Orange Rule",
+        "body": "Orange fills always carry ink text, never white. Orange text on light grounds uses Burnt Orange Ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "`font-variant-numeric: tabular-nums` is set on the body and is never turned off. Times, kilometres, and durations must line up.",
+        "section": "typography"
+      },
+      {
+        "name": "The Weight-Not-Case Rule",
+        "body": "Hierarchy comes from weight and size. The system has no uppercase labels, no tracked-out small caps, and no kicker lines above headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Float Rule",
+        "body": "Anything over the map is a white sheet with the sheet-float shadow. Nothing sits on the map without one.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** float every home-view control over the map on a white sheet with the sheet-float shadow and a 20px radius.",
+      "**Do** use taxi yellow for exactly one active, selected, primary, or \"now\" mark per context, and yellow-soft for larger selected fills.",
+      "**Do** reserve orange for 15+ minutes and red (#d92d20) for 60+ minutes, GPS off, or lost signal. Put ink text on orange fills.",
+      "**Do** keep every interactive target at least 44px tall (36px only for the compact size inside dense sheets) and shape it as a pill.",
+      "**Do** keep tabular numerals on, and set times and durations at 700 to 800 weight.",
+      "**Do** keep sub-pages on the warm ground with white cards. Only the Xarita home floats over the map.",
+      "**Do** draw icons as inline 20px stroke SVG (2px stroke, round caps) in the current text colour."
+    ],
+    "donts": [
+      "**Don't** build grey KPI-card dashboards or hero-metric tiles. Summarise with an inline chip line, as the left sheet and Hisobot do.",
+      "**Don't** separate page sections with heavy black horizontal rules in the old editorial style. Dividers are hairlines; the 3px ink line belongs only to the trip rail and waypoint rings.",
+      "**Don't** hide a red or orange ETA bubble to resolve a collision. Flip it, or suppress a neutral one instead.",
+      "**Don't** use orange, red, or blue for decoration, branding, or emphasis that is not a state.",
+      "**Don't** add uppercase eyebrow or kicker labels above headings, hard offset shadows, or a second typeface.",
+      "**Don't** put white text on orange fills."
+    ]
+  }
+}

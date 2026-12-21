@@ -1,0 +1,108 @@
+{
+  "title": "Dadilroq variantlar",
+  "question": "Yangi to'plam. Tuzilish hamon bir xil (chapda ustalar, o'rtada xarita, o'ngda kun tartibi) — farqi ko'rinish va o'ziga xos elementda.",
+  "followup": true,
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "catalogId": "japanese-high-density-web",
+      "label": "Zich yapon sayti uslubi",
+      "kicker": "THE ROLL",
+      "lineage": "Yaponiya do'kon va yangilik saytlari",
+      "thesis": "Har bir usta — ingichka chiziqli kichik quti, tepasida qizil yorliq. Bir ekranda hamma ustaning holati, kichik vaqt chizig'i, km va to'xtashlari zich joylashadi.",
+      "palette": ["#FFFFFF", "#111111", "#D7261E", "#E3E5E8", "#6B7280"],
+      "materials": ["ingichka ramkali modullar", "qizil yorliqlar", "kichik zich shrift"],
+      "viewport": "Chapda ko'p qatorli menyu, o'rtada ustalar modullari mozaikasi (har birida mini xarita va chiziq), o'ngda tanlangan ustaning to'liq kuni.",
+      "risk": "Siz «ma'lumot ko'p, chalkash» dedingiz — bu uslub aynan zichlikka qurilgan, yoshi kattaroq rahbarga mayda shrift og'ir bo'lishi mumkin.",
+      "raised": [
+        { "from": "challenger-laban", "raise": "Vaqt chizig'idagi har bir bo'lak uzunligi aniq qancha turganiga teng." },
+        { "from": "challenger-catalog", "raise": "Moduldagi raqamli joyni bossangiz, xarita o'sha joyga sakraydi." }
+      ],
+      "hero": "https://impeccable.style/worlds/cards/japanese-high-density-web-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/japanese-high-density-web.webp"
+    },
+    {
+      "id": "challenger-ticket",
+      "kind": "challenger",
+      "catalogId": "vernacular-ephemera-jet-age-ticket-wallet",
+      "label": "Aviachipta hamyoni",
+      "verdict": "wins",
+      "lineage": "1960-yillar aviakompaniya chiptalari",
+      "thesis": "Ustaning kuni — chiptalar kitobchasi: har bir to'xtash joyi bitta kupon (vaqt, joy, qancha turdi katta raqamlarda), ular orasida yo'l yoyi va km. GPS o'chsa kuponga qizil «GPS O'CHIQ» muhri bosiladi.",
+      "palette": ["#14284B", "#FFFFFF", "#C8102E", "#5B3A8C", "#EEF1F6"],
+      "materials": ["kupon qog'ozi", "chiptadek ingichka katakchalar", "qizil muhrlar", "binafsha «nusxa» raqamlari"],
+      "viewport": "Tepada to'q ko'k (aviakompaniya) panel: sana, menyu. Chapda ustalar — har biri kichik «boarding pass»: ismi, holati, hozir qayerda. O'rtada xarita. Ustani bossangiz o'ngda uning kuponlari ketma-ket: 09:10 OFIS 26 daq → 6,4 km → 09:43 Registon 50 daq…",
+      "case": "Chiptani hamma taniydi; har bir to'xtash = bitta kupon, kun = sayohat — panelning ma'nosiga to'liq mos. Zich yapon uslubidan ikkala o'lchovda ham kuchli.",
+      "risk": "Kupon bezaklari haddan oshsa o'yinchoqqa o'xshab qoladi — muhr va katakchalar faqat holat ko'rsatish uchun ishlatiladi.",
+      "raised": [
+        { "from": "challenger-laban", "raise": "Kupon balandligi qancha turilganiga mutanosib: uzoq turish ko'zga darhol tashlanadi." },
+        { "from": "challenger-crouwel", "raise": "Hamma narsa bitta qat'iy katak setkasiga tushadi." }
+      ],
+      "hero": "https://impeccable.style/worlds/cards/vernacular-ephemera-jet-age-ticket-wallet-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/vernacular-ephemera-jet-age-ticket-wallet.webp"
+    },
+    {
+      "id": "challenger-laban",
+      "kind": "challenger",
+      "catalogId": "notation-diagram-systems-labanotation",
+      "label": "Raqs notasi (vaqt ustuni)",
+      "verdict": "competitive",
+      "lineage": "Laban raqs yozuvi",
+      "thesis": "Kun pastdan yuqoriga o'sadigan vertikal ustun: har bir to'xtash bloki uzunligi aniq davomiyligiga teng, yo'l — shtrixli, GPS o'chiq — nuqtali.",
+      "palette": ["#FFFFFF", "#111111", "#BDBDBD"],
+      "materials": ["qora bloklar", "shtrix va nuqtali to'ldirish"],
+      "viewport": "O'rtada ustalar yonma-yon vertikal ustunlar, vaqt pastdan yuqoriga.",
+      "case": "Davomiylikni juda aniq ko'rsatadi, lekin rahbar bu yozuvni tanimaydi.",
+      "risk": "Teskari vaqt yo'nalishi chalg'itadi.",
+      "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-labanotation-hero.webp"
+    },
+    {
+      "id": "challenger-crouwel",
+      "kind": "challenger",
+      "catalogId": "crouwel-grid-specimen",
+      "label": "Katakli plakat",
+      "verdict": "declined",
+      "lineage": "Wim Crouwel plakatlari",
+      "palette": ["#FFFFFF", "#1E3FD8"],
+      "materials": ["ko'rinib turgan setka"],
+      "case": "Plakatga o'xshaydi, ishchi ekranga emas.",
+      "kept": "Qat'iy katak setkasi."
+    },
+    {
+      "id": "challenger-catalog",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-doujin-event-catalog",
+      "label": "Ko'rgazma katalogi",
+      "verdict": "declined",
+      "lineage": "yapon ko'rgazma kataloglari",
+      "palette": ["#2B2B2B", "#E9E6DF"],
+      "materials": ["gazeta qog'ozi", "raqamli katakchalar"],
+      "case": "Juda mayda va kulrang.",
+      "kept": "Raqam ↔ xaritadagi joy bog'lanishi."
+    },
+    {
+      "id": "challenger-font",
+      "kind": "challenger",
+      "catalogId": "variable-font-specimen",
+      "label": "Shrift namunasi",
+      "verdict": "declined",
+      "lineage": "o'zgaruvchan shriftlar sayti",
+      "palette": ["#FAFAFA", "#111111"],
+      "materials": ["ulkan harflar"],
+      "case": "Panel vazifasiga aloqasi yo'q.",
+      "kept": "Bitta surgich hamma narsani jonli o'zgartiradi."
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "Odatiy kuzatuv paneli",
+    "thesis": "GPS-kuzatuv xizmatlarining standart ko'rinishi, puxta bajarilgan.",
+    "palette": ["#FFFFFF", "#111827", "#2563EB", "#E5E7EB"],
+    "materials": ["yon menyu", "ko'rsatkich kartochkalari", "xarita"],
+    "viewport": "Chapda oq menyu, tepada ko'rsatkichlar, o'rtada xarita va jadval.",
+    "risk": "Hech qanday o'ziga xoslik yo'q."
+  }
+}

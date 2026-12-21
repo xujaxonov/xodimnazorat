@@ -1,0 +1,124 @@
+{
+  "title": "Panel qaysi ko'rinishda bo'lsin?",
+  "question": "Bitta yo'nalishni tanlang. Hammasida tuzilish bir xil: chapda ustalar ro'yxati, o'rtada katta xarita, ustani bossangiz o'ngda kun tartibi. Farqi — ko'rinish va o'ziga xos element.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Marshrut chizig'i",
+      "kicker": "THE ROLL",
+      "lineage": "metro va avtobus yo'nalish sxemalari",
+      "thesis": "Har bir ustaning kuni metro liniyasi kabi chiziladi: to'xtagan joylari — bekatlar, ular orasidagi yo'l — liniya. Har bir ustaning o'z rangi bor.",
+      "palette": ["#16233F", "#F3F4F6", "#E2312D", "#1FA05A", "#2F6FDB", "#F08C1A", "#D92D20"],
+      "materials": ["transport belgilari shrifti (Golos)", "aniq 2px liniyalar", "bekat doirachalari", "jadvalga tekis raqamlar"],
+      "viewport": "Chapda to'q ko'k menyu va ustalar ro'yxati (har biri o'z liniya rangida, holati yonida: «Turibdi 25 daq»). O'rtada katta xarita, ustalar o'z rangidagi belgida. Ustani bossangiz o'ngda kuni bekatlar sxemasi ko'rinishida ochiladi: bekat qanchalik uzoq turilgan bo'lsa, doira shunchalik katta.",
+      "risk": "Ranglar ko'p bo'lib ketsa ko'z charchaydi; holat ranglari (qizil, sariq) liniya ranglari bilan aralashmasligi kerak.",
+      "raised": [
+        { "from": "challenger-ikeda", "raise": "Barcha vaqt va masofalar ustun bo'yicha tekis raqamlarda: ko'z bir qarashda solishtiradi." },
+        { "from": "challenger-rail", "raise": "Kun chizig'i yagona harakatlanuvchi element: boshqa hamma narsa jim turadi." },
+        { "from": "challenger-zoo", "raise": "Nomlangan joylar (ofis, ombor) xaritada tekis rangli maydon bo'lib ko'rinadi." },
+        { "from": "challenger-mono", "raise": "Bitta urg'u rangi faqat «hozir» uchun: jonli nuqta va hozirgi vaqt chizig'i." }
+      ]
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Taksi ilovasi uslubi",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Yandex Go / Yandex Xaritalar",
+      "thesis": "Butun ekran — xarita, ustiga oq yumaloq kartochkalar suzib turadi. Hamma o'zbek telefonida ko'rgan tanish ko'rinish.",
+      "palette": ["#FFFFFF", "#1A1A1A", "#FFCC00", "#E8E8E8", "#D92D20"],
+      "materials": ["oq suzuvchi kartochkalar", "yumaloq burchaklar", "sariq urg'u", "yumshoq soya"],
+      "viewport": "Xarita butun ekranda. Chapda oq kartochka ichida ustalar ro'yxati, ustani bossangiz pastdan/o'ngdan kartochka chiqadi — kun tartibi bilan.",
+      "risk": "Juda tanish: bunday panellar ko'p, o'ziga xosligi kam."
+    },
+    {
+      "id": "challenger-orienteering",
+      "kind": "challenger",
+      "catalogId": "notation-diagram-systems-orienteering-map",
+      "label": "Orientirlash xaritasi",
+      "verdict": "competitive",
+      "lineage": "sport orientirlash xaritalari",
+      "thesis": "Xarita tinch, och ranglarda; ustaning yo'li ustidan binafsha rangda chiziladi, to'xtagan joylari raqamli doiralar, yonida «nazorat punktlari» jadvali.",
+      "palette": ["#FFFFFF", "#F2E7A6", "#B5651D", "#2A8FD6", "#A3238E"],
+      "materials": ["binafsha marshrut", "raqamli doiralar", "punktlar jadvali"],
+      "viewport": "Xarita och, yo'l binafsha; o'ngda raqamli punktlar jadvali: vaqt, joy, qancha turdi.",
+      "case": "Marshrutni juda aniq ko'rsatadi, lekin rahbar bu sport uslubini tanimaydi.",
+      "risk": "Bir ustadan ko'pini birga ko'rsatishda binafsha yagona rang yetmaydi.",
+      "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-orienteering-map-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/notation-diagram-systems-orienteering-map.webp"
+    },
+    {
+      "id": "challenger-ikeda",
+      "kind": "challenger",
+      "catalogId": "ikeda-datamatics",
+      "label": "Faqat qora-oq raqamlar",
+      "verdict": "declined",
+      "lineage": "Ryoji Ikeda data-san'ati",
+      "palette": ["#000000", "#FFFFFF"],
+      "materials": ["shtrix-kod", "monospace raqamlar"],
+      "case": "Rahbar uchun sovuq va qiyin o'qiladi.",
+      "kept": "Raqamlar qat'iy ustunlarda.",
+      "hero": "https://impeccable.style/worlds/cards/ikeda-datamatics-hero.webp"
+    },
+    {
+      "id": "challenger-mono",
+      "kind": "challenger",
+      "catalogId": "digital-design-canon-monochrome-product-marketing",
+      "label": "Kulrang + bitta rang",
+      "verdict": "declined",
+      "lineage": "dasturiy mahsulot saytlari",
+      "palette": ["#FAFAFA", "#111111", "#2563EB"],
+      "materials": ["neytral shkala"],
+      "case": "Toza, lekin hamma panellarga o'xshaydi; ustalarni bir-biridan ajratish qiyin.",
+      "kept": "Urg'u rangini juda kam ishlatish intizomi."
+    },
+    {
+      "id": "challenger-rail",
+      "kind": "challenger",
+      "catalogId": "rw-centre-rail-reference-setting",
+      "label": "Kitob sahifasi, markaziy ustun",
+      "verdict": "declined",
+      "lineage": "ilmiy nashrlar teruvi",
+      "palette": ["#1B1B1B", "#C0392B", "#EFE8DA"],
+      "materials": ["ingichka chiziqlar", "keng hoshiya"],
+      "case": "Ishchi ekran emas, kitobga o'xshab qoladi.",
+      "kept": "Bitta harakatlanuvchi o'q."
+    },
+    {
+      "id": "challenger-zoo",
+      "kind": "challenger",
+      "catalogId": "aww2-zoo-gardens-guide-map",
+      "label": "Bog' sxemasi, tekis ranglar",
+      "verdict": "declined",
+      "lineage": "hayvonot bog'i yo'riqnoma xaritasi",
+      "palette": ["#8ED462", "#F5F1E4", "#FF705D", "#F5E211"],
+      "materials": ["tekis rangli maydonlar"],
+      "case": "Bolalarcha, jiddiy nazorat uchun mos emas.",
+      "kept": "Joylar tekis rangli maydon sifatida."
+    },
+    {
+      "id": "challenger-video",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-vertical-video-feed-surface",
+      "label": "Video lenta",
+      "verdict": "declined",
+      "lineage": "TikTok / Reels",
+      "palette": ["#000000", "#FFFFFF"],
+      "materials": ["to'liq ekran"],
+      "case": "Bir vaqtda bitta usta — rahbarga hammasini birga ko'rish kerak.",
+      "kept": "Hech narsa."
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "Odatiy kuzatuv paneli",
+    "thesis": "GPS-kuzatuv xizmatlarining standart ko'rinishi, puxta bajarilgan.",
+    "palette": ["#FFFFFF", "#111827", "#2563EB", "#E5E7EB"],
+    "materials": ["yon menyu", "ko'rsatkich kartochkalari", "xarita"],
+    "viewport": "Chapda oq menyu, tepada ko'rsatkichlar, o'rtada xarita va jadval.",
+    "risk": "Hech qanday o'ziga xoslik yo'q."
+  }
+}

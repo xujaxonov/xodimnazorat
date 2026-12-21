@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Montajchi nazorat</title>
+<meta name="theme-color" content="#fce000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23fce000'/%3E%3Cpath d='M16 7a7 7 0 0 0-7 7c0 5 7 11 7 11s7-6 7-11a7 7 0 0 0-7-7z' fill='%2321201f'/%3E%3Ccircle cx='16' cy='14' r='2.6' fill='%23fce000'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/style.css?v=2.0.6">
+</head>
+<body class="page">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="10" fill="#fce000"/><path d="M16 7a7 7 0 0 0-7 7c0 5 7 11 7 11s7-6 7-11a7 7 0 0 0-7-7z" fill="#21201f"/><circle cx="16" cy="14" r="2.6" fill="#fce000"/></symbol>
+</svg>
+
+<div id="login" class="login" hidden>
+  <form id="loginForm">
+    <svg class="logo"><use href="#logo"/></svg>
+    <h1>Montajchi nazorat</h1>
+    <p>Rahbar paneliga kirish</p>
+    <label for="pw">Parol</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="b p" type="submit">Kirish</button>
+    <div class="err" id="loginErr"></div>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <div id="ground" class="mapground" aria-label="Xarita"></div>
+  <header class="top">
+    <a class="brand" href="#xarita"><svg class="logo"><use href="#logo"/></svg><span>Montajchi nazorat</span></a>
+    <nav id="nav" aria-label="Bo'limlar"></nav>
+    <div class="sp"></div>
+    <div class="banner" id="botBanner" hidden></div>
+  </header>
+  <main id="view"></main>
+</div>
+
+<div id="drawer" class="drawer" hidden><div class="dpanel" role="dialog" aria-modal="true"><button class="b ic s close" id="drawerX" aria-label="Yopish"></button><div id="dbody"></div></div></div>
+<div id="tip" class="tip" hidden></div>
+<div id="toast" class="toast" hidden role="status"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/app.js?v=2.0.6"></script>
+</body>
+</html>
